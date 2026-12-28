@@ -1,0 +1,55 @@
+Tsunami
+Map, texture and sound credits
+
+Geiranger and Bora Bora
+Roads, buildings and coastline data © OpenStreetMap contributors.
+Open Database License (ODbL)
+https://www.openstreetmap.org/copyright
+
+Geiranger
+Norway terrain data © Kartverket, adapted for the game.
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Bora Bora
+Terrain and village data from Section Cadastre-Topographie de la
+Polynésie française, data.gouv.fr, CC BY. Modified for the game.
+https://www.data.gouv.fr/
+
+Surfaces and sky
+Poly Haven, CC0
+https://polyhaven.com/
+
+Sound effects
+The game uses edited, filtered and mixed excerpts of field recordings.
+
+Wu Tsan-Cheng, “空軍十村,新竹市東區 - Demolition of old house”
+https://archive.org/details/aporee_38259_43754
+Creative Commons Attribution 3.0 Unported
+https://creativecommons.org/licenses/by/3.0/
+
+Public domain recordings
+
+Klong Muang Beach, Felix Blume
+https://archive.org/details/aporee_47896_54429
+
+Niagara Falls, chandaniheera7
+https://archive.org/details/aporee_62675_72111
+
+Tolka at Large Weir, Griffith Park, Dublin
+https://archive.org/details/aporee_28010_32285
+
+Tolt Dam Flood Siren in Forest, King County, Washington
+https://archive.org/details/aporee_23465_27282
+
+Ben Milam Hotel Demolition, ryan urban
+https://archive.org/details/aporee_16078_18656
+
+Excavator versus old building, maciej janasik
+https://archive.org/details/aporee_22476_26080
+
+Scrap Metal Grapple, deridder_robin
+https://archive.org/details/aporee_42522_48500
+
+The Sound of Breaking Glass Part 2, Molieire
+https://archive.org/details/20160103Glass2
